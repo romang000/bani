@@ -1,0 +1,445 @@
+:root {
+  color: #17211b;
+  background: #f7f4ee;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.hero {
+  min-height: 88vh;
+  padding: 24px clamp(18px, 4vw, 64px) 72px;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(15, 25, 20, 0.88) 0%, rgba(15, 25, 20, 0.68) 48%, rgba(15, 25, 20, 0.18) 100%),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2200&q=85") center/cover;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand,
+.navPhone,
+.navLinks {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.navLinks {
+  gap: clamp(12px, 2.6vw, 32px);
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 15px;
+}
+
+.navLinks a:hover,
+.navPhone:hover {
+  color: #fff;
+}
+
+.navPhone {
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.heroContent {
+  width: min(1180px, 100%);
+  margin: auto auto 0;
+  padding-top: 80px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: #b86f32;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #f2c36d;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 760px;
+  margin-bottom: 24px;
+  font-size: clamp(42px, 6vw, 78px);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.heroText {
+  max-width: 650px;
+  margin-bottom: 34px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.65;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.primaryButton,
+.secondaryButton,
+.contactForm button {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 6px;
+  font-weight: 800;
+}
+
+.primaryButton,
+.contactForm button {
+  border: 0;
+  background: #d6893f;
+  color: #101813;
+  padding: 0 22px;
+  cursor: pointer;
+}
+
+.secondaryButton {
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  color: #fff;
+  padding: 0 22px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.section {
+  padding: 92px clamp(18px, 4vw, 64px);
+}
+
+.sectionHeader {
+  width: min(1180px, 100%);
+  margin: 0 auto 36px;
+  display: grid;
+  gap: 8px;
+}
+
+.sectionHeader h2,
+.contactInfo h2 {
+  max-width: 760px;
+  margin-bottom: 0;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.08;
+}
+
+.serviceGrid,
+.reviewGrid,
+.materialGrid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 18px;
+}
+
+.serviceGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.serviceCard,
+.reviewCard {
+  border: 1px solid #e5ded2;
+  border-radius: 8px;
+  background: #fffaf2;
+  padding: 28px;
+  box-shadow: 0 18px 42px rgba(56, 43, 27, 0.08);
+}
+
+.cardIcon,
+.materialItem svg {
+  color: #2d6549;
+}
+
+.serviceCard h3,
+.materialItem h3 {
+  margin: 18px 0 10px;
+  font-size: 22px;
+}
+
+.serviceCard strong {
+  display: block;
+  margin-bottom: 16px;
+  color: #b86f32;
+  font-size: 21px;
+}
+
+.serviceCard p,
+.materialItem p,
+.reviewCard p,
+.contactInfo p {
+  color: #5f655f;
+  line-height: 1.7;
+}
+
+.processBand {
+  width: min(1180px, 100%);
+  margin: 22px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 18px;
+  border-radius: 8px;
+  background: #203c2f;
+  color: #fff;
+}
+
+.processBand div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 12px;
+}
+
+.materials {
+  background: #e9efe7;
+}
+
+.materialGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.materialItem {
+  display: flex;
+  gap: 18px;
+  padding: 26px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(45, 101, 73, 0.18);
+}
+
+.reviewGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.reviewCard {
+  position: relative;
+  min-height: 315px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quoteIcon {
+  color: rgba(184, 111, 50, 0.32);
+}
+
+.stars {
+  margin: 14px 0 16px;
+  color: #d6893f;
+  display: flex;
+  gap: 4px;
+}
+
+.reviewCard footer {
+  margin-top: auto;
+  display: grid;
+  gap: 4px;
+}
+
+.reviewCard footer span {
+  color: #77736b;
+  font-size: 14px;
+}
+
+.contact {
+  padding: 92px clamp(18px, 4vw, 64px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.75fr);
+  gap: clamp(28px, 6vw, 84px);
+  background: #17211b;
+  color: #fff;
+}
+
+.contactInfo {
+  justify-self: end;
+  width: min(540px, 100%);
+}
+
+.contactInfo p {
+  max-width: 510px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.contactRows {
+  display: grid;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.contactRows a,
+.contactRows span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contactForm {
+  width: min(520px, 100%);
+  display: grid;
+  gap: 16px;
+  padding: 26px;
+  border-radius: 8px;
+  background: #fffaf2;
+  color: #17211b;
+}
+
+.contactForm label {
+  display: grid;
+  gap: 8px;
+  color: #3b433d;
+  font-weight: 700;
+}
+
+.contactForm input,
+.contactForm select,
+.contactForm textarea {
+  width: 100%;
+  border: 1px solid #ddd1c1;
+  border-radius: 6px;
+  background: #fff;
+  color: #17211b;
+  padding: 13px 14px;
+  outline: none;
+}
+
+.contactForm input:focus,
+.contactForm select:focus,
+.contactForm textarea:focus {
+  border-color: #d6893f;
+  box-shadow: 0 0 0 3px rgba(214, 137, 63, 0.18);
+}
+
+.contactForm textarea {
+  resize: vertical;
+}
+
+.contactForm button {
+  margin-top: 4px;
+  width: 100%;
+}
+
+.formNote {
+  margin: 0;
+  color: #2d6549;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .nav {
+    align-items: flex-start;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .hero {
+    min-height: 780px;
+    background:
+      linear-gradient(180deg, rgba(15, 25, 20, 0.92) 0%, rgba(15, 25, 20, 0.72) 58%, rgba(15, 25, 20, 0.4) 100%),
+      url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=82") center/cover;
+  }
+
+  .serviceGrid,
+  .reviewGrid,
+  .processBand,
+  .materialGrid,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .contactInfo {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 560px) {
+  .navPhone span {
+    display: none;
+  }
+
+  .brand span {
+    font-size: 16px;
+  }
+
+  .section,
+  .contact {
+    padding-top: 66px;
+    padding-bottom: 66px;
+  }
+
+  .heroActions a {
+    width: 100%;
+  }
+
+  .serviceCard,
+  .reviewCard,
+  .materialItem,
+  .contactForm {
+    padding: 22px;
+  }
+
+  .materialItem {
+    flex-direction: column;
+  }
+}
